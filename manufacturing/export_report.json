@@ -1,0 +1,353 @@
+{
+ "source": "PanTilt_Assembly_RevB2.FCStd",
+ "source_md5": "adb4a4248033876d8632b45a61ae0b40",
+ "state": {
+  "PanAngle": 0.0,
+  "TiltAngle": 0.0,
+  "Explode": 0.0
+ },
+ "mesh": {
+  "linear_deviation_mm": 0.05,
+  "angular_deviation_deg": 5.0
+ },
+ "parts": {
+  "Base": {
+   "body": "Base",
+   "body_placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+   "cad": {
+    "valid": true,
+    "solids": 1,
+    "shells": 1,
+    "volume_mm3": 31836.469994117375,
+    "area_mm2": 26569.185850572987,
+    "bbox": [
+     -35.0,
+     -35.0,
+     0.0,
+     35.0,
+     35.0,
+     43.0
+    ],
+    "size": [
+     70.0,
+     70.0,
+     43.0
+    ]
+   },
+   "stl": {
+    "file": "Base_RevB2.stl",
+    "bytes": 535484,
+    "header": "PROTOTYPE - PanTilt Rev B.2 - prototype print only - hw dims unconfirmed - mm",
+    "independent": {
+     "triangles": 10708,
+     "vertices": 5336,
+     "degenerate": 0,
+     "boundary_edges": 0,
+     "nonmanifold_edges": 0,
+     "nonmanifold_vertices": 0,
+     "inconsistent_orientation_edges": 0,
+     "components": 1,
+     "signed_volume_mm3": 31831.45606797747,
+     "euler_characteristic": -18,
+     "genus": 10.0,
+     "bbox": [
+      -35.0,
+      -35.0,
+      0.0,
+      35.0,
+      35.0,
+      43.0
+     ]
+    },
+    "freecad_mesh_checks": {
+     "isSolid": true,
+     "hasNonManifolds": false,
+     "hasSelfIntersections": false,
+     "components": 1,
+     "hasNonUniformOrientedFacets": false,
+     "volume": 31831.416015625
+    },
+    "volume_dev_pct": -0.01574900150937536,
+    "bbox_dev_mm": 0.0,
+    "watertight": true,
+    "manifold": true,
+    "one_solid": true,
+    "outward_normals": true
+   },
+   "step": {
+    "file": "Base_RevB2.step",
+    "bytes": 107705,
+    "units_mm": true,
+    "reimport_valid": true,
+    "reimport_solids": 1,
+    "volume_dev_pct": -4.925071360443705e-12,
+    "bbox_dev_mm": 0.0
+   },
+   "orientation_review": {
+    "+X up": {
+     "height_mm": 70.0,
+     "bed_contact_mm2": 234.09423309801588,
+     "overhang_area_mm2": 4029.476923133857
+    },
+    "-X up": {
+     "height_mm": 70.0,
+     "bed_contact_mm2": 234.06593121227718,
+     "overhang_area_mm2": 4032.6652800894262
+    },
+    "+Y up": {
+     "height_mm": 70.0,
+     "bed_contact_mm2": 209.09423309801593,
+     "overhang_area_mm2": 4180.111055713122
+    },
+    "-Y up": {
+     "height_mm": 70.0,
+     "bed_contact_mm2": 234.06593121227715,
+     "overhang_area_mm2": 4163.8707714356015
+    },
+    "+Z up": {
+     "height_mm": 43.0,
+     "bed_contact_mm2": 3536.7536580073365,
+     "overhang_area_mm2": 1078.0442610431214
+    },
+    "-Z up": {
+     "height_mm": 43.0,
+     "bed_contact_mm2": 28.000000485033524,
+     "overhang_area_mm2": 4591.094265939822
+    }
+   },
+   "mass_g": {
+    "solid_PETG": 40.432316892529066,
+    "printed_estimate_range": [
+     38.41070104790261,
+     40.432316892529066
+    ]
+   }
+  },
+  "PanTiltBracket": {
+   "body": "PanTiltBracket",
+   "body_placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+   "cad": {
+    "valid": true,
+    "solids": 1,
+    "shells": 1,
+    "volume_mm3": 12051.367203598162,
+    "area_mm2": 8426.727530999497,
+    "bbox": [
+     -25.315698604072065,
+     -28.61,
+     24.0,
+     18.500000000000004,
+     38.39,
+     103.00000000000001
+    ],
+    "size": [
+     43.81569860407207,
+     67.0,
+     79.00000000000001
+    ]
+   },
+   "stl": {
+    "file": "PanTiltBracket_RevB2.stl",
+    "bytes": 455884,
+    "header": "PROTOTYPE - PanTilt Rev B.2 - prototype print only - hw dims unconfirmed - mm",
+    "independent": {
+     "triangles": 9116,
+     "vertices": 4534,
+     "degenerate": 0,
+     "boundary_edges": 0,
+     "nonmanifold_edges": 0,
+     "nonmanifold_vertices": 0,
+     "inconsistent_orientation_edges": 0,
+     "components": 1,
+     "signed_volume_mm3": 12050.608869537255,
+     "euler_characteristic": -24,
+     "genus": 13.0,
+     "bbox": [
+      -25.315698623657227,
+      -28.610000610351562,
+      24.0,
+      18.5,
+      38.38999938964844,
+      103.0
+     ]
+    },
+    "freecad_mesh_checks": {
+     "isSolid": true,
+     "hasNonManifolds": false,
+     "hasSelfIntersections": false,
+     "components": 1,
+     "hasNonUniformOrientedFacets": false,
+     "volume": 12050.2900390625
+    },
+    "volume_dev_pct": -0.006292514766961302,
+    "bbox_dev_mm": 6.103515630684342e-07,
+    "watertight": true,
+    "manifold": true,
+    "one_solid": true,
+    "outward_normals": true
+   },
+   "step": {
+    "file": "PanTiltBracket_RevB2.step",
+    "bytes": 124669,
+    "units_mm": true,
+    "reimport_valid": true,
+    "reimport_solids": 1,
+    "volume_dev_pct": 6.867604020614833e-12,
+    "bbox_dev_mm": 1.1972645097557688e-12
+   },
+   "orientation_review": {
+    "+X up": {
+     "height_mm": 43.81569862365723,
+     "bed_contact_mm2": 0.0,
+     "overhang_area_mm2": 992.1481596488092
+    },
+    "-X up": {
+     "height_mm": 43.81569862365723,
+     "bed_contact_mm2": 261.78282126417616,
+     "overhang_area_mm2": 726.6667373721157
+    },
+    "+Y up": {
+     "height_mm": 67.0,
+     "bed_contact_mm2": 148.0,
+     "overhang_area_mm2": 1389.2615778226027
+    },
+    "-Y up": {
+     "height_mm": 67.0,
+     "bed_contact_mm2": 9.0,
+     "overhang_area_mm2": 1474.636638206454
+    },
+    "+Z up": {
+     "height_mm": 79.0,
+     "bed_contact_mm2": 21.00000242854003,
+     "overhang_area_mm2": 1734.4118769795245
+    },
+    "-Z up": {
+     "height_mm": 79.0,
+     "bed_contact_mm2": 0.0,
+     "overhang_area_mm2": 1654.1607523856687
+    }
+   },
+   "mass_g": {
+    "solid_PETG": 15.305236348569666,
+    "printed_estimate_range": [
+     14.539974531141182,
+     15.305236348569666
+    ]
+   }
+  },
+  "CameraAdapter": {
+   "body": "CameraAdapter",
+   "body_placement": "Placement [Pos=(0,0,0), Yaw-Pitch-Roll=(0,0,0)]",
+   "cad": {
+    "valid": true,
+    "solids": 1,
+    "shells": 1,
+    "volume_mm3": 4659.516114064275,
+    "area_mm2": 3538.25063107497,
+    "bbox": [
+     -13.500000000000004,
+     8.389999999999997,
+     -13.500000000000004,
+     13.500000000000004,
+     41.89,
+     16.8017444890565
+    ],
+    "size": [
+     27.000000000000007,
+     33.5,
+     30.301744489056503
+    ]
+   },
+   "stl": {
+    "file": "CameraAdapter_RevB2.stl",
+    "bytes": 368384,
+    "header": "PROTOTYPE - PanTilt Rev B.2 - prototype print only - hw dims unconfirmed - mm",
+    "independent": {
+     "triangles": 7366,
+     "vertices": 3665,
+     "degenerate": 0,
+     "boundary_edges": 0,
+     "nonmanifold_edges": 0,
+     "nonmanifold_vertices": 0,
+     "inconsistent_orientation_edges": 0,
+     "components": 1,
+     "signed_volume_mm3": 4658.95092450194,
+     "euler_characteristic": -18,
+     "genus": 10.0,
+     "bbox": [
+      -13.499828338623047,
+      8.390000343322754,
+      -13.499957084655762,
+      13.5,
+      41.88999938964844,
+      16.80174446105957
+     ]
+    },
+    "freecad_mesh_checks": {
+     "isSolid": true,
+     "hasNonManifolds": false,
+     "hasSelfIntersections": false,
+     "components": 1,
+     "hasNonUniformOrientedFacets": false,
+     "volume": 4658.939453125
+    },
+    "volume_dev_pct": -0.01212979091603672,
+    "bbox_dev_mm": 0.00017166137695667771,
+    "watertight": true,
+    "manifold": true,
+    "one_solid": true,
+    "outward_normals": true
+   },
+   "step": {
+    "file": "CameraAdapter_RevB2.step",
+    "bytes": 61909,
+    "units_mm": true,
+    "reimport_valid": true,
+    "reimport_solids": 1,
+    "volume_dev_pct": 4.25515955161183e-12,
+    "bbox_dev_mm": 7.780442956573097e-13
+   },
+   "orientation_review": {
+    "+X up": {
+     "height_mm": 26.999828338623047,
+     "bed_contact_mm2": 2.3522236247905397,
+     "overhang_area_mm2": 740.2426950288631
+    },
+    "-X up": {
+     "height_mm": 26.999828338623047,
+     "bed_contact_mm2": 0.0,
+     "overhang_area_mm2": 745.7291633446197
+    },
+    "+Y up": {
+     "height_mm": 33.499999046325684,
+     "bed_contact_mm2": 563.9300819463356,
+     "overhang_area_mm2": 125.44128122393803
+    },
+    "-Y up": {
+     "height_mm": 33.499999046325684,
+     "bed_contact_mm2": 82.80000305175781,
+     "overhang_area_mm2": 606.5710947936543
+    },
+    "+Z up": {
+     "height_mm": 30.301701545715332,
+     "bed_contact_mm2": 0.0,
+     "overhang_area_mm2": 333.71603545309813
+    },
+    "-Z up": {
+     "height_mm": 30.301701545715332,
+     "bed_contact_mm2": 0.0,
+     "overhang_area_mm2": 337.1444576876294
+    }
+   },
+   "mass_g": {
+    "solid_PETG": 5.91758546486163,
+    "printed_estimate_range": [
+     5.621706191618548,
+     5.91758546486163
+    ]
+   }
+  }
+ },
+ "source_md5_after": "adb4a4248033876d8632b45a61ae0b40",
+ "source_unchanged": true
+}
